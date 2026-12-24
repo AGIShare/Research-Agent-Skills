@@ -2,14 +2,27 @@
 
 English · [简体中文](README.zh-CN.md) · [MIT](LICENSE)
 
-Ten bilingual skills for tracing evidence, studying energy emissions and checking empirical results. Run every example offline with Python 3.10+ and the standard library. No model key or Stata license is needed for the examples.
+11 bilingual skills for tracing evidence, assessing product footprints, studying energy emissions and checking empirical results. Run every example offline with Python 3.10+ and the standard library. No model key or Stata license is needed for the examples.
 
 ```sh
 git clone https://github.com/AGIShare/Research-Agent-Skills.git
 cd Research-Agent-Skills
+python skills/life-cycle-assessment/scripts/run.py skills/life-cycle-assessment/example.json
 python skills/carbon-lmdi/scripts/run.py skills/carbon-lmdi/example.json
 python verify.py
 ```
+
+## Case study · How much carbon is in a delivered kWh?
+
+Use [life-cycle-assessment](skills/life-cycle-assessment/SKILL.md) to compare a rooftop solar system across materials, manufacturing, distribution, use and end of life. The fictional inventory totals 900 kg CO₂e over 30,000 kWh of net AC delivery. Materials contribute 44.4% of the footprint.
+
+| Independent scenarios | Climate (g CO₂e/kWh) | Acidification (g SO₂e/kWh) |
+|---|---:|---:|
+| Baseline | 30 | 0.12 |
+| Halve the manufacturing electricity climate factor | 25 | 0.12 |
+| Deliver 20% less energy with unchanged inputs | 37.5 | 0.15 |
+
+Only the first alternative reduces total emissions. Lower output increases the footprint per kWh. Replace the synthetic activity data and factors with documented sources for a screening study.
 
 ## Case study · Why did emissions fall while output rose?
 
@@ -32,6 +45,7 @@ Components are rounded independently. Totals use unrounded quantities. This acco
 | [evidence-matrix](skills/evidence-matrix/SKILL.md) | Check verbatim excerpts against supplied passages | [Input](skills/evidence-matrix/example.json) → [Output](skills/evidence-matrix/expected.json) |
 | [research-gap](skills/research-gap/SKILL.md) | Map coverage across a screened sample | [Input](skills/research-gap/example.json) → [Output](skills/research-gap/expected.json) |
 | [energy-carbon-inventory](skills/energy-carbon-inventory/SKILL.md) | Calculate combustion CO₂ by fuel in tonnes | [Input](skills/energy-carbon-inventory/example.json) → [Output](skills/energy-carbon-inventory/expected.json) |
+| [life-cycle-assessment](skills/life-cycle-assessment/SKILL.md) | Product carbon footprint, lifecycle impacts and sensitivity | [Input](skills/life-cycle-assessment/example.json) → [Output](skills/life-cycle-assessment/expected.json) |
 | [carbon-lmdi](skills/carbon-lmdi/SKILL.md) | Decompose emissions into three drivers | [Input](skills/carbon-lmdi/example.json) → [Output](skills/carbon-lmdi/expected.json) |
 | [regression-audit](skills/regression-audit/SKILL.md) | Check estimates, uncertainty, significance and N by model | [Input](skills/regression-audit/example.json) → [Output](skills/regression-audit/expected.json) |
 | [coefficient-plot](skills/coefficient-plot/SKILL.md) | Render an editable interval plot as SVG | [Input](skills/coefficient-plot/example.json) → [Output](skills/coefficient-plot/expected.json) |

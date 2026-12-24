@@ -1,0 +1,114 @@
+{
+  "study": {
+    "product": "Illustrative 1 kWp rooftop PV system",
+    "goal": "Explore lifecycle hotspots and energy yield sensitivity. Synthetic data only.",
+    "functional_unit": "1 kWh AC delivered at the meter",
+    "boundary": "cradle-to-grave",
+    "geography": "Fictional region",
+    "period": "30 years, assumed 1000 kWh net per year",
+    "allocation_rule": "Single output. All listed activities belong to this system. No avoided grid emissions or recycling credit.",
+    "cutoffs": "Packaging, storage and building reinforcement omitted. No battery."
+  },
+  "functional_units": 30000.0,
+  "indicators": {
+    "climate": {
+      "unit": "kg CO2e",
+      "method": "Synthetic GWP100, demo v1"
+    },
+    "acidification": {
+      "unit": "kg SO2e",
+      "method": "Synthetic acidification equivalents, demo v1"
+    }
+  },
+  "excluded_stages": {},
+  "coverage": "all_five_stages_listed",
+  "baseline": {
+    "climate": {
+      "inventory_total": 900.0,
+      "per_functional_unit": 0.03,
+      "stage_per_unit": {
+        "materials": 0.013333333333333334,
+        "manufacturing": 0.01,
+        "distribution": 0.0026666666666666666,
+        "use": 0.0026666666666666666,
+        "end_of_life": 0.0013333333333333333
+      },
+      "stage_percent": {
+        "materials": 44.44444444444444,
+        "manufacturing": 33.333333333333336,
+        "distribution": 8.88888888888889,
+        "use": 8.88888888888889,
+        "end_of_life": 4.444444444444445
+      },
+      "largest_stages": [
+        "materials"
+      ],
+      "activity_per_unit": {
+        "equipment": 0.013333333333333334,
+        "factory_power": 0.01,
+        "freight": 0.0026666666666666666,
+        "service": 0.0026666666666666666,
+        "treatment": 0.0013333333333333333
+      }
+    },
+    "acidification": {
+      "inventory_total": 3.6,
+      "per_functional_unit": 0.00012,
+      "stage_per_unit": {
+        "materials": 6.666666666666667e-05,
+        "manufacturing": 3.3333333333333335e-05,
+        "distribution": 6.666666666666667e-06,
+        "use": 1e-05,
+        "end_of_life": 3.3333333333333333e-06
+      },
+      "stage_percent": {
+        "materials": 55.55555555555556,
+        "manufacturing": 27.77777777777778,
+        "distribution": 5.555555555555555,
+        "use": 8.333333333333334,
+        "end_of_life": 2.7777777777777777
+      },
+      "largest_stages": [
+        "materials"
+      ],
+      "activity_per_unit": {
+        "equipment": 6.666666666666667e-05,
+        "factory_power": 3.3333333333333335e-05,
+        "freight": 6.666666666666667e-06,
+        "service": 1e-05,
+        "treatment": 3.3333333333333333e-06
+      }
+    }
+  },
+  "scenarios": {
+    "cleaner_power": {
+      "assumption": "Synthetic supplier alternative halves the factory electricity GWP factor only. Acidification held fixed for sensitivity analysis.",
+      "functional_units": 30000.0,
+      "results": {
+        "climate": {
+          "per_functional_unit": 0.025,
+          "change_percent": -16.66666667
+        },
+        "acidification": {
+          "per_functional_unit": 0.00012,
+          "change_percent": 0.0
+        }
+      }
+    },
+    "lower_yield": {
+      "assumption": "20% lower lifetime output at fixed inputs and service life.",
+      "functional_units": 24000.0,
+      "results": {
+        "climate": {
+          "per_functional_unit": 0.0375,
+          "change_percent": 25.0
+        },
+        "acidification": {
+          "per_functional_unit": 0.00015,
+          "change_percent": 25.0
+        }
+      }
+    }
+  },
+  "notice": "Screening only. Retain input sources and check omissions before reporting."
+}

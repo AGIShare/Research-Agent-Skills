@@ -2,14 +2,27 @@
 
 [English](README.md) · 简体中文 · [MIT](LICENSE)
 
-从核查论文原句到解释能源排放变化，10 个独立技能，每个都有双语操作说明、可运行脚本、示例和预期输出。用 Python 3.10 以上版本即可离线跑完示例，无需模型密钥或 Stata。
+11 个独立技能涵盖论文原句核查、产品碳足迹、能源排放分解和实证研究。每个技能都有双语操作说明、可运行脚本、示例和预期输出。用 Python 3.10 以上版本即可离线跑完示例，无需模型密钥或 Stata。
 
 ```sh
 git clone https://github.com/AGIShare/Research-Agent-Skills.git
 cd Research-Agent-Skills
+python skills/life-cycle-assessment/scripts/run.py skills/life-cycle-assessment/example.json
 python skills/carbon-lmdi/scripts/run.py skills/carbon-lmdi/example.json
 python verify.py
 ```
+
+## 案例 · 屋顶光伏每交付一度电的碳足迹是多少？
+
+[生命周期评价技能](skills/life-cycle-assessment/SKILL.md)分别核算原材料、制造、配送、使用维护和报废处理。模拟系统全寿命期排放 900 千克 CO₂e，净交付 30,000 千瓦时交流电，原材料贡献了 44.4% 的碳足迹。
+
+| 独立情景 | 碳足迹（克 CO₂e/千瓦时） | 酸化影响（克 SO₂e/千瓦时） |
+|---|---:|---:|
+| 基准 | 30 | 0.12 |
+| 仅将制造用电排放因子减半 | 25 | 0.12 |
+| 投入不变，净交付电量下降 20% | 37.5 | 0.15 |
+
+第一个替代情景减少了排放总量。第二个情景中总量不变，分摊到每度电的排放增加。示例全部采用模拟数据，实际初筛时请替换为有出处的活动量和影响因子。
 
 ## 案例 · 产出增长，为什么排放下降？
 
@@ -32,6 +45,7 @@ python verify.py
 | [evidence-matrix](skills/evidence-matrix/SKILL.md) | 核对逐字引文，整理支持和相反证据 | [输入](skills/evidence-matrix/example.json) → [结果](skills/evidence-matrix/expected.json) |
 | [research-gap](skills/research-gap/SKILL.md) | 标记给定样本文献里的覆盖空白 | [输入](skills/research-gap/example.json) → [结果](skills/research-gap/expected.json) |
 | [energy-carbon-inventory](skills/energy-carbon-inventory/SKILL.md) | 按燃料核算燃烧排放和占比 | [输入](skills/energy-carbon-inventory/example.json) → [结果](skills/energy-carbon-inventory/expected.json) |
+| [life-cycle-assessment](skills/life-cycle-assessment/SKILL.md) | 全生命周期评价、产品碳足迹与敏感性分析 | [输入](skills/life-cycle-assessment/example.json) → [结果](skills/life-cycle-assessment/expected.json) |
 | [carbon-lmdi](skills/carbon-lmdi/SKILL.md) | 分解经济规模、能耗强度、单位能耗排放 | [输入](skills/carbon-lmdi/example.json) → [结果](skills/carbon-lmdi/expected.json) |
 | [regression-audit](skills/regression-audit/SKILL.md) | 按模型核对估计值、标准误、星号和样本量 | [输入](skills/regression-audit/example.json) → [结果](skills/regression-audit/expected.json) |
 | [coefficient-plot](skills/coefficient-plot/SKILL.md) | 按实际置信区间绘制可编辑 SVG | [输入](skills/coefficient-plot/example.json) → [结果](skills/coefficient-plot/expected.json) |

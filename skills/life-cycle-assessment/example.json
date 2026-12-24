@@ -1,0 +1,111 @@
+{
+  "product": "Illustrative 1 kWp rooftop PV system",
+  "goal": "Explore lifecycle hotspots and energy yield sensitivity. Synthetic data only.",
+  "functional_unit": "1 kWh AC delivered at the meter",
+  "functional_units": 30000,
+  "boundary": "cradle-to-grave",
+  "geography": "Fictional region",
+  "period": "30 years, assumed 1000 kWh net per year",
+  "allocation_rule": "Single output. All listed activities belong to this system. No avoided grid emissions or recycling credit.",
+  "cutoffs": "Packaging, storage and building reinforcement omitted. No battery.",
+  "indicators": {
+    "climate": {
+      "unit": "kg CO2e",
+      "method": "Synthetic GWP100, demo v1"
+    },
+    "acidification": {
+      "unit": "kg SO2e",
+      "method": "Synthetic acidification equivalents, demo v1"
+    }
+  },
+  "inventory": [
+    {
+      "id": "equipment",
+      "stage": "materials",
+      "amount": 200,
+      "unit": "kg",
+      "activity_source": "Synthetic bill of activities A1",
+      "allocation": 1,
+      "factor_per": "kg",
+      "factors": {
+        "climate": 2,
+        "acidification": 0.01
+      },
+      "factor_source": "Fictitious demonstration factor F1, v1"
+    },
+    {
+      "id": "factory_power",
+      "stage": "manufacturing",
+      "amount": 500,
+      "unit": "kWh",
+      "activity_source": "Synthetic bill of activities A2",
+      "allocation": 1,
+      "factor_per": "kWh",
+      "factors": {
+        "climate": 0.6,
+        "acidification": 0.002
+      },
+      "factor_source": "Fictitious demonstration factor F2, v1"
+    },
+    {
+      "id": "freight",
+      "stage": "distribution",
+      "amount": 1000,
+      "unit": "t-km",
+      "activity_source": "Synthetic bill of activities A3",
+      "allocation": 1,
+      "factor_per": "t-km",
+      "factors": {
+        "climate": 0.08,
+        "acidification": 0.0002
+      },
+      "factor_source": "Fictitious demonstration factor F3, v1"
+    },
+    {
+      "id": "service",
+      "stage": "use",
+      "amount": 2,
+      "unit": "visit",
+      "activity_source": "Synthetic bill of activities A4",
+      "allocation": 1,
+      "factor_per": "visit",
+      "factors": {
+        "climate": 40,
+        "acidification": 0.15
+      },
+      "factor_source": "Fictitious demonstration factor F4, v1"
+    },
+    {
+      "id": "treatment",
+      "stage": "end_of_life",
+      "amount": 200,
+      "unit": "kg",
+      "activity_source": "Synthetic bill of activities A5",
+      "allocation": 1,
+      "factor_per": "kg",
+      "factors": {
+        "climate": 0.2,
+        "acidification": 0.0005
+      },
+      "factor_source": "Fictitious demonstration factor F5, v1"
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "cleaner_power",
+      "assumption": "Synthetic supplier alternative halves the factory electricity GWP factor only. Acidification held fixed for sensitivity analysis.",
+      "changes": {
+        "factory_power": {
+          "factors": {
+            "climate": 0.3
+          }
+        }
+      }
+    },
+    {
+      "name": "lower_yield",
+      "assumption": "20% lower lifetime output at fixed inputs and service life.",
+      "functional_units": 24000
+    }
+  ]
+}

@@ -1,12 +1,12 @@
-"""Run all ten examples and regression tests. No network or optional packages."""
+"""Run all examples and regression tests. No network or optional packages."""
 import json
 import subprocess
 import sys
 from pathlib import Path
 
 skills = sorted(p for p in (Path(__file__).parent / "skills").iterdir() if p.is_dir())
-if len(skills) != 10:
-    sys.exit("Expected the ten v0.1 skills")
+if len(skills) != 11:
+    sys.exit("Expected 11 skill directories")
 
 for folder in skills:
     cmd = [sys.executable, "-B", "-X", "utf8"]
