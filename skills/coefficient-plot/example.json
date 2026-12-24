@@ -1,0 +1,20 @@
+{
+  "title": "Carbon price and emissions",
+  "unit": "Log CO2 per price unit",
+  "interval": "95% CI",
+  "reference": 0,
+  "rows": [
+    {
+      "label": "Baseline",
+      "low": -0.06,
+      "b": -0.032,
+      "high": -0.004
+    },
+    {
+      "label": "Firm FE",
+      "low": -0.041,
+      "b": -0.013,
+      "high": 0.015
+    }
+  ]
+}

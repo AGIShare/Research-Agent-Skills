@@ -1,0 +1,44 @@
+{
+  "claims": [
+    {
+      "id": "C1",
+      "text": "两站点等待时间均缩短。"
+    }
+  ],
+  "sources": [
+    {
+      "id": "A",
+      "at": "p. 7",
+      "text": "试点后，平均等待时间缩短了 5 分钟。"
+    },
+    {
+      "id": "B",
+      "at": "表 2",
+      "text": "站点 B 的平均等待时间增加了 2 分钟。"
+    }
+  ],
+  "evidence": [
+    {
+      "claim": "C1",
+      "source": "A",
+      "at": "p. 7",
+      "quote": "平均等待时间缩短了 5 分钟",
+      "stance": "supports",
+      "caveat": "仅站点 A，不能代表两地。"
+    },
+    {
+      "claim": "C1",
+      "source": "B",
+      "at": "表 2",
+      "quote": "平均等待时间增加了 2 分钟",
+      "stance": "challenges"
+    },
+    {
+      "claim": "C1",
+      "source": "A",
+      "at": "p. 7",
+      "quote": "平均等待时间缩短了 8 分钟",
+      "stance": "supports"
+    }
+  ]
+}

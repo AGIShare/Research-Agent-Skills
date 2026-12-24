@@ -1,0 +1,17 @@
+{
+  "scope": "Demo region / 2020 prices / synthetic",
+  "periods": [
+    {
+      "year": 2020,
+      "real_gdp": 100,
+      "energy_TJ": 40,
+      "tCO2": 2000
+    },
+    {
+      "year": 2025,
+      "real_gdp": 125,
+      "energy_TJ": 42,
+      "tCO2": 1750
+    }
+  ]
+}

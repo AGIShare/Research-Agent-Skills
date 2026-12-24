@@ -1,0 +1,50 @@
+{
+  "scope": "模拟检索，2025-02-01，教学题集 A，中文，纳入报告就医结局的研究。",
+  "minimum": 2,
+  "cells": [
+    {
+      "population": "乡村",
+      "outcome": "等待时间",
+      "count": 0,
+      "status": "empty",
+      "studies": {}
+    },
+    {
+      "population": "城市",
+      "outcome": "费用",
+      "count": 1,
+      "status": "sparse",
+      "studies": {
+        "D": [
+          "D p. 8"
+        ]
+      }
+    },
+    {
+      "population": "乡村",
+      "outcome": "费用",
+      "count": 1,
+      "status": "sparse",
+      "studies": {
+        "C": [
+          "C p. 1"
+        ]
+      }
+    },
+    {
+      "population": "城市",
+      "outcome": "等待时间",
+      "count": 2,
+      "status": "threshold_met",
+      "studies": {
+        "A": [
+          "A p. 2",
+          "A Appendix"
+        ],
+        "B": [
+          "B p. 4"
+        ]
+      }
+    }
+  ]
+}

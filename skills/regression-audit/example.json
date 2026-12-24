@@ -1,0 +1,23 @@
+{
+  "run_id": "demo-07",
+  "reported": [
+    {
+      "model": "M1",
+      "term": "carbon_price",
+      "b": "-0.032",
+      "se": "0.018",
+      "stars": "***",
+      "n": 180
+    }
+  ],
+  "estimates": [
+    {
+      "model": "M1",
+      "term": "carbon_price",
+      "b": -0.0321,
+      "se": 0.0181,
+      "p": 0.078,
+      "n": 178
+    }
+  ]
+}

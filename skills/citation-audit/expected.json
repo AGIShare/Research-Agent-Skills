@@ -1,0 +1,37 @@
+{
+  "matched": [
+    {
+      "at": "p.2",
+      "key": "LI　2022a",
+      "candidates": [
+        "L1"
+      ]
+    }
+  ],
+  "missing": [
+    {
+      "at": "p.4",
+      "key": "王 2019",
+      "candidates": []
+    }
+  ],
+  "ambiguous": [
+    {
+      "at": "p.3",
+      "key": "陈 2021",
+      "candidates": [
+        "C1",
+        "C2"
+      ]
+    }
+  ],
+  "uncited": [
+    "L2"
+  ],
+  "duplicate_keys": {
+    "陈 2021": [
+      "C1",
+      "C2"
+    ]
+  }
+}

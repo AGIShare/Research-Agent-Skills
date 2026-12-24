@@ -1,0 +1,22 @@
+{
+  "boundary": "Demo plant / 2024 / boilers",
+  "combustion_tCO2": 220.0,
+  "fuels": {
+    "A": {
+      "fuel": "A",
+      "TJ": 2,
+      "kgCO2_per_TJ": 85000,
+      "source": "Synthetic A",
+      "tCO2": 170.0,
+      "share": 0.7727272727272727
+    },
+    "B": {
+      "fuel": "B",
+      "TJ": 1,
+      "kgCO2_per_TJ": 50000,
+      "source": "Synthetic B",
+      "tCO2": 50.0,
+      "share": 0.22727272727272727
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "boundary": "Demo plant / 2024 / boilers",
+  "fuels": [
+    {
+      "fuel": "A",
+      "TJ": 2,
+      "kgCO2_per_TJ": 85000,
+      "source": "Synthetic A"
+    },
+    {
+      "fuel": "B",
+      "TJ": 1,
+      "kgCO2_per_TJ": 50000,
+      "source": "Synthetic B"
+    }
+  ]
+}

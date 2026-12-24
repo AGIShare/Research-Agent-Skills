@@ -1,0 +1,33 @@
+{
+  "comments": 3,
+  "open": 2,
+  "orphan_replies": [],
+  "ledger": [
+    {
+      "id": "R1.1",
+      "state": "ready_for_human_review",
+      "issues": [],
+      "matched_sources": [
+        "revision:p4 L12"
+      ]
+    },
+    {
+      "id": "R1.2",
+      "state": "open",
+      "issues": [
+        "missing_reason"
+      ],
+      "matched_sources": [
+        "log:run-7 L20"
+      ]
+    },
+    {
+      "id": "R2.1",
+      "state": "open",
+      "issues": [
+        "missing_reply"
+      ],
+      "matched_sources": []
+    }
+  ]
+}

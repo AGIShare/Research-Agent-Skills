@@ -1,0 +1,35 @@
+{
+  "matrix": [
+    {
+      "claim": "C1",
+      "text": "两站点等待时间均缩短。",
+      "excerpts": [
+        {
+          "source": "A",
+          "at": "p. 7",
+          "quote": "平均等待时间缩短了 5 分钟",
+          "stance": "supports",
+          "caveat": "仅站点 A，不能代表两地。"
+        },
+        {
+          "source": "B",
+          "at": "表 2",
+          "quote": "平均等待时间增加了 2 分钟",
+          "stance": "challenges"
+        }
+      ],
+      "source_count": 2,
+      "mixed_stances": true
+    }
+  ],
+  "flagged": [
+    {
+      "claim": "C1",
+      "reason": "quote_mismatch",
+      "source": "A",
+      "at": "p. 7",
+      "quote": "平均等待时间缩短了 8 分钟",
+      "stance": "supports"
+    }
+  ]
+}

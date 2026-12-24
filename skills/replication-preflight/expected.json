@@ -1,0 +1,18 @@
+{
+  "scripts_reviewed": 2,
+  "finding_count": 2,
+  "findings": [
+    {
+      "file": "regress.do",
+      "line": 2,
+      "code": "document_dependency",
+      "detail": "reghdfe"
+    },
+    {
+      "file": "regress.do",
+      "line": 4,
+      "code": "check_seed_scope",
+      "detail": ""
+    }
+  ]
+}

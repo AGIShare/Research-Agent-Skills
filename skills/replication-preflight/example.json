@@ -1,0 +1,13 @@
+{
+  "entry": "main.do",
+  "scripts": {
+    "main.do": "version 17\nuse \"data/panel.dta\", clear\ndo regress\n",
+    "regress.do": "* Check availability before submission\nreghdfe revenue reform, absorb(id year)\nesttab using tables.csv, replace\nbootstrap: regress revenue reform"
+  },
+  "files": [
+    "data/panel.dta"
+  ],
+  "packages": {
+    "estout": "3.32"
+  }
+}

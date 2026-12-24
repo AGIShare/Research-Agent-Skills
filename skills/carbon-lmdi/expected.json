@@ -1,0 +1,14 @@
+{
+  "scope": "Demo region / 2020 prices / synthetic",
+  "years": [
+    2020,
+    2025
+  ],
+  "change_tCO2": -250,
+  "effects_tCO2": {
+    "activity": 417.77357917,
+    "energy_intensity": -326.42771059,
+    "carbon_per_energy": -341.34586858
+  },
+  "unrounded_residual_tCO2": 0.0
+}

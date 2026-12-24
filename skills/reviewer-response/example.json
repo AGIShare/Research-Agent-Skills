@@ -1,0 +1,44 @@
+{
+  "comments": [
+    {
+      "id": "R1.1",
+      "text": "What is the panel unit?"
+    },
+    {
+      "id": "R1.2",
+      "text": "Please cluster by region."
+    },
+    {
+      "id": "R2.1",
+      "text": "请补充样本筛选条件。"
+    }
+  ],
+  "sources": {
+    "revision:p4 L12": "Our unit is the firm-year. Region changes are recorded annually.",
+    "log:run-7 L20": "Standard errors clustered by firm."
+  },
+  "replies": [
+    {
+      "id": "R1.1",
+      "decision": "changed",
+      "response": "We specified the panel unit on page 4.",
+      "evidence": [
+        {
+          "source": "revision:p4 L12",
+          "quote": "Our unit is the firm-year."
+        }
+      ]
+    },
+    {
+      "id": "R1.2",
+      "decision": "declined",
+      "response": "We kept firm-level clustering.",
+      "evidence": [
+        {
+          "source": "log:run-7 L20",
+          "quote": "Standard errors clustered by firm."
+        }
+      ]
+    }
+  ]
+}

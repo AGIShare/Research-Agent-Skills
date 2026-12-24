@@ -1,0 +1,19 @@
+{
+  "run_id": "demo-07",
+  "checks": [
+    {
+      "model": "M1",
+      "term": "carbon_price",
+      "differences": {
+        "stars": {
+          "reported": "***",
+          "expected": "*"
+        },
+        "n": {
+          "reported": 180,
+          "expected": 178
+        }
+      }
+    }
+  ]
+}
